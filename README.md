@@ -7,16 +7,6 @@
 🔭 Currently working at [satsafeti.com](https://satsafeti.com)
 <br>
 Personal: [AbdurRohit](https://github.com/AbdurRohit)
-<br>
-
-<a href="mailto:sheikhofficial2023@gmail.com"><img src="./images/gmail.svg" alt="Email" height="28" /></a>&nbsp;
-<a href="https://x.com/18xdeveloper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/ffffff"><img src="https://cdn.simpleicons.org/x/000000" alt="X" height="28" /></picture></a>&nbsp;
-<a href="https://www.linkedin.com/in/sheikh-abdur-rohit-61131321a/"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="28" /></a>&nbsp;
-<a href="https://www.youtube.com/channel/UCX7eZiGb-bWpcBaPDOZK9xA"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="28" /></a>
-
-[📄 Resume](https://docs.google.com/document/d/1sB0Yc8YC75x8HvZNXCTq7I_5DFjdAuWi/edit?usp=sharing&ouid=111076572719051537298&rtpof=true&sd=true)
-
-<br>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
